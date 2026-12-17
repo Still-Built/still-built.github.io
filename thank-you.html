@@ -1,0 +1,247 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Thank You | Still Built Custom Carpentry</title>
+
+    <meta name="description" content="Thank you for contacting Still Built. Your message has been received. We look forward to discussing your project.">
+    <meta name="robots" content="noindex, follow">
+
+    <link rel="stylesheet" href="stillbuilt2.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #0a0a0a;
+        }
+
+        .thankyou-page {
+            min-height: 100vh;
+            min-height: 100svh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 20px;
+            position: relative;
+            overflow: hidden;
+            background:
+                radial-gradient(
+                    ellipse at center,
+                    rgba(146, 102, 34, 0.10) 0%,
+                    rgba(10, 10, 10, 0) 65%
+                ),
+                #0a0a0a;
+        }
+
+        .thankyou-page::before {
+            content: "";
+            position: absolute;
+            inset: 18px;
+            border: 1px solid rgba(220, 178, 88, 0.16);
+            pointer-events: none;
+        }
+
+        .thankyou-content {
+            width: 100%;
+            max-width: 750px;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+            padding: 40px 20px;
+            animation: fadeIn 1s ease;
+        }
+
+        .thankyou-logo {
+            width: 190px;
+            max-width: 65%;
+            height: auto;
+            margin-bottom: 40px;
+        }
+
+        .thankyou-check {
+            width: 62px;
+            height: 62px;
+            border: 1px solid #b18a48;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 28px;
+            color: #dcb258;
+            font-size: 29px;
+        }
+
+        .thankyou-eyebrow {
+            display: block;
+            color: #dcb258;
+            font-family: 'Cinzel', serif;
+            font-size: 12px;
+            letter-spacing: 4px;
+            margin-bottom: 20px;
+        }
+
+        .thankyou-content h1 {
+            font-family: 'Cinzel', serif;
+            color: #fff;
+            font-size: clamp(30px, 5vw, 50px);
+            font-weight: 500;
+            letter-spacing: 2px;
+            line-height: 1.35;
+            margin: 0 0 25px;
+        }
+
+        .thankyou-content h1 span {
+            color: #dcb258;
+        }
+
+        .thankyou-divider {
+            width: 70px;
+            height: 1px;
+            background: #b18a48;
+            margin: 30px auto;
+        }
+
+        .thankyou-message {
+            color: rgba(255, 255, 255, 0.75);
+            font-family: sans-serif;
+            font-size: 15px;
+            line-height: 1.9;
+            max-width: 560px;
+            margin: 0 auto;
+        }
+
+        .thankyou-note {
+            color: #dcb258;
+            font-family: 'Cinzel', serif;
+            font-size: 12px;
+            letter-spacing: 2px;
+            margin: 30px 0 35px;
+        }
+
+        .thankyou-home {
+            display: inline-block;
+            padding: 15px 35px;
+            border: 1px solid #b18a48;
+            color: #fff;
+            text-decoration: none;
+            font-family: 'Cinzel', serif;
+            font-size: 12px;
+            letter-spacing: 2px;
+            transition: all 0.3s ease;
+        }
+
+        .thankyou-home:hover {
+            background: #b18a48;
+            color: #0a0a0a;
+        }
+
+        .thankyou-footer {
+            position: absolute;
+            bottom: 35px;
+            left: 0;
+            width: 100%;
+            text-align: center;
+            color: rgba(255, 255, 255, 0.35);
+            font-family: sans-serif;
+            font-size: 10px;
+            letter-spacing: 2px;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(15px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .thankyou-page::before {
+                inset: 10px;
+            }
+
+            .thankyou-content {
+                padding: 25px 15px;
+            }
+
+            .thankyou-logo {
+                width: 155px;
+                margin-bottom: 30px;
+            }
+
+            .thankyou-message {
+                font-size: 14px;
+            }
+
+            .thankyou-footer {
+                font-size: 8px;
+                letter-spacing: 1px;
+                bottom: 22px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .thankyou-content {
+                animation: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<section class="thankyou-page">
+
+    <div class="thankyou-content">
+
+ 
+
+        <div class="thankyou-check">✓</div>
+
+        <span class="thankyou-eyebrow">
+            MESSAGE RECEIVED
+        </span>
+
+        <h1>
+            THANK YOU FOR<br>
+            <span>REACHING OUT.</span>
+        </h1>
+
+        <div class="thankyou-divider"></div>
+
+        <p class="thankyou-message">
+            We appreciate you taking the time to get in touch.
+            Your message has been successfully submitted, and we look
+            forward to learning more about your project.
+        </p>
+
+        <p class="thankyou-note">
+            WE'LL BE IN TOUCH SOON.
+        </p>
+
+        <a href="index.html" class="thankyou-home">
+            RETURN TO HOMEPAGE
+        </a>
+
+    </div>
+
+    <div class="thankyou-footer">
+        STILL BUILT CUSTOM CARPENTRY | BUILT ON EXPERIENCE. GROUNDED IN TRUST.
+    </div>
+
+</section>
+
+</body>
+</html>
