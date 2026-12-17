@@ -151,17 +151,18 @@
                 <p>Fields marked with * are required.</p>
             </div>
 
-            <form
-                class="project-form"
-                action="https://formsubmit.co/stillbuiltcc@gmail.com"
-                method="POST">
+                  <form action="https://api.web3forms.com/submit" method="POST">
+  <input type="hidden" name="access_key" value="b9ccf9e2-867a-444b-a0f1-e8451dff40f1">
 
-                <!-- FormSubmit Settings -->
-                <input type="hidden" name="_subject" value="New Project Inquiry | Still Built Website">
-                <input type="hidden" name="_template" value="table">
+    <!-- Redirect to Custom Thank You Page -->
+    <input type="hidden" name="redirect" value="https://stillbuiltcustom.ca/thank-you.html">
 
-                <!-- Spam Protection -->
-                <input type="text" name="_honey" class="form-honey" tabindex="-1" autocomplete="off">
+    <!-- Email Subject -->
+    <input type="hidden" name="subject" value="New Website Inquiry">
+
+    <!-- Email Template -->
+    <input type="hidden" name="from_name" value="Still-Built Website Contact Form">
+
 
                 <!-- Name and Email -->
                 <div class="form-row">
@@ -287,7 +288,7 @@
                 <button type="submit" class="contact-submit">
                     SEND PROJECT INQUIRY <span>→</span>
                 </button>
-
+<br>
                 <p class="form-note">
                     Your information will only be used to respond to your project inquiry.
                 </p>
